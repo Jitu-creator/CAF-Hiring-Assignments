@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/assignment2-kvstore.iml" filepath="$PROJECT_DIR$/.idea/assignment2-kvstore.iml" />
+      <module fileurl="file://$PROJECT_DIR$/kvstore/kvstore.iml" filepath="$PROJECT_DIR$/kvstore/kvstore.iml" />
+    </modules>
+  </component>
+</project>
