@@ -20,9 +20,7 @@ Key-Value Store API
 
 REST API endpoints:
 
-POST /store?key=KEY&value=VALUE&ttl=SECONDS → store a key. 
-GET /store?key=KEY → retrieve a key. 
-DELETE /store?key=KEY → delete a key. 
-DELETE /store?key=KEY → delete a key 
-
-Returns JSON errors for missing or expired keys.
+POST /store?key=KEY&value=VALUE&ttl=SECONDS - store a key. 
+GET /store?key=KEY - retrieve a key. 
+DELETE /store?key=KEY - delete a key. 
+DELETE /store?key=KEY - delete a key 
